@@ -1,0 +1,18 @@
+[project]
+name = "const-convention-borda"
+version = "0.1.0"
+description = "Borda count functions for Harvard 2026 Constitutional Convention"
+authors = [{name="Nick Masi", email="nmasi@hks.harvard.edu"}]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "numpy>=2.5.5",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "pytest>=9.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
